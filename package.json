@@ -1,0 +1,18 @@
+{
+  "name": "room-homepage",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "sass --watch scss:css --verbose"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.2",
+  "dependencies": {
+    "prettier": "^3.8.1",
+    "prettier-plugin-css-order": "^2.2.0",
+    "sass": "^1.97.3"
+  }
+}

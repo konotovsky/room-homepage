@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <title>Frontend Mentor | Room homepage</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="header__container container">
+        <button class="burger-menu__open btn" aria-label="Open menu">
+          <img
+            class="burger-menu__open-img"
+            src="./images/icon-hamburger.svg"
+            alt="Burger menu icon"
+          />
+        </button>
+
+        <a href="/" class="header__logo logo">
+          <img
+            class="header__logo-img"
+            src="./images/logo.svg"
+            alt="Room logo"
+          />
+        </a>
+
+        <nav class="header__nav nav">
+          <ul class="nav__list">
+            <li class="nav__item"><a href="#" class="nav__link">Home</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">Shop</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+            <li class="nav__item"><a href="#" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__slider">
+          <div class="hero__slider-track">
+            <picture class="hero__slide">
+              <source
+                srcset="./images/mobile-image-hero-1.jpg"
+                media="(max-width: 375px)"
+              />
+              <source
+                srcset="./images/tablet-image-hero-1.jpg"
+                media="(max-width: 768px)"
+              />
+              <img src="./images/desktop-image-hero-1.jpg" alt="Room 1" />
+            </picture>
+            <picture class="hero__slide">
+              <source
+                srcset="./images/mobile-image-hero-2.jpg"
+                media="(max-width: 375px)"
+              />
+              <source
+                srcset="./images/tablet-image-hero-2.jpg"
+                media="(max-width: 768px)"
+              />
+              <img src="./images/desktop-image-hero-2.jpg" alt="Room 2" />
+            </picture>
+            <picture class="hero__slide">
+              <source
+                srcset="./images/mobile-image-hero-3.jpg"
+                media="(max-width: 375px)"
+              />
+              <source
+                srcset="./images/tablet-image-hero-3.jpg"
+                media="(max-width: 768px)"
+              />
+              <img src="./images/desktop-image-hero-3.jpg" alt="Room 3" />
+            </picture>
+          </div>
+          <div class="hero__slider-btns">
+            <button class="hero__slider-btn btn" aria-label="Prev image">
+              <img
+                class="hero__slider-btn-img"
+                src="./images/icon-angle-left.svg"
+                alt="Prev image icon"
+              />
+            </button>
+            <button class="hero__slider-btn btn" aria-label="Next image">
+              <img
+                class="hero__slider-btn-img"
+                src="./images/icon-angle-right.svg"
+                alt="Next image icon"
+              />
+            </button>
+          </div>
+        </div>
+        <div class="hero__content">
+          <div class="hero__container container">
+            <h1 class="hero__title">Discover innovative ways to decorate</h1>
+            <p class="hero__description">
+              We provide unmatched quality, comfort, and style for property
+              owners across the country. Our experts combine form and function
+              in bringing your vision to life. Create a room in your own style
+              with our collection and make your property a reflection of you and
+              what you love.
+            </p>
+            <a class="hero__link btn" href="#"
+              >SHOP NOW<svg
+                width="40"
+                height="12"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M34.05 0l5.481 5.527h.008v.008L40 6l-.461.465v.063l-.062-.001L34.049 12l-.662-.668 4.765-4.805H0v-1h38.206l-4.82-4.86L34.05 0z"
+                  fill="currentColor"
+                  fill-rule="nonzero"
+                /></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+      <section class="about">
+        <div class="about__image">
+          <picture class="about__image-img">
+            <source
+              srcset="./images/image-about-dark.jpg"
+              media="(max-width: 375px)"
+            />
+            <source
+              srcset="./images/tablet-image-about-dark.jpg"
+              media="(max-width: 768px)"
+            />
+            <img
+              class="about__image-img"
+              src="./images/tablet-image-about-dark.jpg"
+              alt="Dark room image"
+            />
+          </picture>
+        </div>
+        <div class="about__container container">
+          <h1 class="about__title">About our furniture</h1>
+          <p class="about__description">
+            Our multifunctional collection blends design and function to suit
+            your individual taste. Make each room unique, or pick a cohesive
+            theme that best express your interests and what inspires you. Find
+            the furniture pieces you need, from traditional to contemporary
+            styles or anything in between. Product specialists are available to
+            help you create your dream space.
+          </p>
+        </div>
+        <div class="about__image">
+          <picture class="about__image-img">
+            <source
+              srcset="./images/image-about-light.jpg"
+              media="(max-width: 375px)"
+            />
+            <source
+              srcset="./images/tablet-image-about-light.jpg"
+              media="(max-width: 768px)"
+            />
+            <img
+              class="about__image-img"
+              src="./images/tablet-image-about-light.jpg"
+              alt="Light chair image"
+            />
+          </picture>
+        </div>
+      </section>
+    </main>
+    <div class="burger-overlay">
+      <div class="burger-menu">
+        <div class="burger-menu__container container">
+          <button class="burger-menu__close btn" aria-label="Close menu">
+            <img
+              class="burger-menu__close-img"
+              src="./images/icon-close.svg"
+              alt="Burger menu close icon"
+            />
+          </button>
+          <nav class="burger-menu__nav nav">
+            <ul class="nav__list">
+              <li class="nav__item"><a href="#" class="nav__link">Home</a></li>
+              <li class="nav__item"><a href="#" class="nav__link">Shop</a></li>
+              <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+              <li class="nav__item">
+                <a href="#" class="nav__link">Contact</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

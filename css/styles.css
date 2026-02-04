@@ -1,0 +1,290 @@
+body {
+  margin: 0;
+  background-color: #ffffff;
+  padding: 0;
+  color: #000000;
+  font-weight: 500;
+  font-size: 16px;
+  font-family: "League Spartan", sans-serif;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 24px;
+  width: 100%;
+}
+
+.btn {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.nav {
+  font: 600 16px/140% "League Spartan";
+  letter-spacing: -0.7px;
+  text-transform: lowercase;
+}
+.nav__list {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+.nav__link {
+  text-decoration: none;
+}
+.nav__link:hover, .nav__link:active {
+  border-bottom: 2px solid #ffffff;
+  padding-bottom: 6px;
+}
+
+.burger-overlay {
+  display: none;
+  position: fixed;
+  z-index: 150;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.burger-menu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  background-color: #ffffff;
+  width: 100%;
+}
+.burger-menu__open-img {
+  width: 20px;
+  height: 14px;
+}
+.burger-menu__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+.burger-menu__nav .nav__link {
+  color: #000000;
+}
+.burger-menu__nav .nav__link:hover,
+.burger-menu__nav .nav__link:active {
+  border-color: #000000;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+}
+.header__container {
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+.header__logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.header__nav {
+  display: none;
+}
+
+.hero__slider {
+  position: relative;
+  height: 360px;
+  overflow: hidden;
+}
+.hero__slider-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  height: 100%;
+}
+.hero__slider-btns {
+  display: flex;
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+.hero__slider-btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #000000;
+  width: 56px;
+  height: 56px;
+}
+.hero__slider-btn:hover, .hero__slider-btn:active {
+  background-color: #444444;
+}
+.hero__slide {
+  flex: 0 0 100%;
+}
+.hero__slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero__container {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+.hero__title {
+  font: 600 40px/100% "League Spartan";
+  letter-spacing: -2px;
+}
+.hero__description {
+  margin-top: 16px;
+  margin-bottom: 32px;
+  color: #a0a0a0;
+  font: 500 16px/140% "League Spartan";
+  letter-spacing: -0.5px;
+}
+.hero__link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #000000;
+  font: 500 15px/100% "League Spartan";
+  letter-spacing: 12.5px;
+  text-decoration: none;
+}
+.hero__link:hover, .hero__link:active {
+  color: #a0a0a0;
+}
+.hero__link svg:hover, .hero__link svg:active {
+  color: #a0a0a0;
+}
+
+.about__container {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+.about__title {
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 22px;
+  font-family: "League Spartan";
+  letter-spacing: 5.83px;
+  text-transform: uppercase;
+}
+.about__description {
+  margin-top: 16px;
+  color: #a0a0a0;
+  font: 500 16px/140% "League Spartan";
+  letter-spacing: -0.5px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-right: 0;
+    padding-left: 0;
+    max-width: 640px;
+  }
+  .hero__slider {
+    height: 400px;
+  }
+  .hero__slider-btn {
+    width: 80px;
+    height: 80px;
+  }
+  .hero__title {
+    font: 600 48px/90% "League Spartan";
+    letter-spacing: -2px;
+    text-wrap: stable;
+  }
+  .hero__link {
+    display: inline-flex;
+    justify-content: start;
+    gap: 24px;
+  }
+  .about__container {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .about__image {
+    width: 100%;
+  }
+  .about__image-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .about__title {
+    font: 700 16px/140% "League Spartan";
+    letter-spacing: 7px;
+  }
+}
+@media (min-width: 1440px) {
+  .burger-menu__open {
+    display: none;
+  }
+  .header__container {
+    justify-content: start;
+    align-items: center;
+    gap: 56px;
+    padding-right: 64px;
+    padding-left: 64px;
+    max-width: 100%;
+  }
+  .header__logo {
+    position: relative;
+    left: 0;
+    transform: translateX(0px);
+  }
+  .header__nav {
+    display: block;
+  }
+  .header__nav .nav__list {
+    padding-left: 0;
+  }
+  .header__nav .nav__link {
+    color: #ffffff;
+  }
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    height: 100dvh;
+  }
+  .hero {
+    display: flex;
+    width: 100%;
+    height: 70%;
+  }
+  .hero__slider {
+    width: 60%;
+    height: 100%;
+  }
+  .hero__content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 100px;
+    width: 40%;
+  }
+  .about {
+    display: flex;
+    width: 100%;
+    height: 30%;
+  }
+  .about__image {
+    height: 100%;
+  }
+  .about__image-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .about__container {
+    padding: 48px 59px;
+  }
+}
+
+/*# sourceMappingURL=styles.css.map */

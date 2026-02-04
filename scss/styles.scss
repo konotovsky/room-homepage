@@ -1,0 +1,400 @@
+@use "sass:map";
+
+$colors: (
+  white: #ffffff,
+  black: #000000,
+  grey-800: #444444,
+  grey-500: #a0a0a0,
+  grey-200: #d8d8d8,
+  grey-100: #efefef,
+  grey-50: #fafafa,
+);
+
+$spacing: (
+  200: 16px,
+  300: 24px,
+  400: 32px,
+  600: 48px,
+  700: 56px,
+  800: 64px,
+);
+
+$text-presets: (
+  1: (
+    font: 600 48px/90% "League Spartan",
+    letter-spacing: -2px,
+  ),
+  2: (
+    font: 600 40px/100% "League Spartan",
+    letter-spacing: -2px,
+  ),
+  3: (
+    font: 700 16px/140% "League Spartan",
+    letter-spacing: 7px,
+  ),
+  4: (
+    font: 600 16px/140% "League Spartan",
+    letter-spacing: -0.7px,
+  ),
+  5: (
+    font: 500 16px/140% "League Spartan",
+    letter-spacing: -0.5px,
+  ),
+  6: (
+    font: 500 15px/100% "League Spartan",
+    letter-spacing: 12.5px,
+  ),
+);
+
+body {
+  margin: 0;
+  background-color: map.get($colors, white);
+  padding: 0;
+  color: map.get($colors, black);
+  font-weight: 500;
+  font-size: 16px;
+  font-family: "League Spartan", sans-serif;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 map.get($spacing, 300);
+  width: 100%;
+}
+
+.btn {
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+.nav {
+  font: map.get(map.get($text-presets, 4), font);
+  letter-spacing: map.get(map.get($text-presets, 4), letter-spacing);
+  text-transform: lowercase;
+
+  &__list {
+    display: flex;
+    gap: map.get($spacing, 400);
+    list-style: none;
+  }
+
+  &__link {
+    text-decoration: none;
+
+    &:hover,
+    &:active {
+      border-bottom: 2px solid map.get($colors, white);
+      padding-bottom: 6px;
+    }
+  }
+}
+
+.burger-overlay {
+  display: none;
+  position: fixed;
+  z-index: 150;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.burger-menu {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 200;
+  background-color: map.get($colors, white);
+  width: 100%;
+
+  &__open {
+    &-img {
+      width: 20px;
+      height: 14px;
+    }
+  }
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: map.get($spacing, 600);
+    padding-bottom: map.get($spacing, 600);
+  }
+
+  &__nav {
+    .nav__link {
+      color: map.get($colors, black);
+    }
+
+    .nav__link:hover,
+    .nav__link:active {
+      border-color: map.get($colors, black);
+    }
+  }
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100%;
+
+  &__container {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: map.get($spacing, 600);
+    padding-bottom: map.get($spacing, 600);
+  }
+
+  &__logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  &__nav {
+    display: none;
+  }
+}
+
+.hero {
+  &__slider {
+    position: relative;
+    height: 360px;
+    overflow: hidden;
+
+    &-track {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+      height: 100%;
+    }
+
+    &-btns {
+      display: flex;
+      position: absolute;
+      right: 0;
+      bottom: 0;
+    }
+
+    &-btn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: map.get($colors, black);
+      width: 56px;
+      height: 56px;
+
+      &:hover,
+      &:active {
+        background-color: map.get($colors, grey-800);
+      }
+    }
+  }
+
+  &__slide {
+    flex: 0 0 100%;
+
+    & img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__container {
+    padding-top: map.get($spacing, 800);
+    padding-bottom: map.get($spacing, 800);
+  }
+
+  &__title {
+    font: map.get(map.get($text-presets, 2), font);
+    letter-spacing: map.get(map.get($text-presets, 2), letter-spacing);
+  }
+
+  &__description {
+    margin-top: map.get($spacing, 200);
+    margin-bottom: map.get($spacing, 400);
+    color: map.get($colors, grey-500);
+    font: map.get(map.get($text-presets, 5), font);
+    letter-spacing: map.get(map.get($text-presets, 5), letter-spacing);
+  }
+
+  &__link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: map.get($colors, black);
+    font: map.get(map.get($text-presets, 6), font);
+    letter-spacing: map.get(map.get($text-presets, 6), letter-spacing);
+    text-decoration: none;
+
+    &:hover,
+    &:active {
+      color: map.get($colors, grey-500);
+    }
+
+    & svg:hover,
+    & svg:active {
+      color: map.get($colors, grey-500);
+    }
+  }
+}
+
+.about {
+  &__container {
+    padding-top: map.get($spacing, 600);
+    padding-bottom: map.get($spacing, 600);
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 22px;
+    font-family: "League Spartan";
+    letter-spacing: 5.83px;
+    text-transform: uppercase;
+  }
+
+  &__description {
+    margin-top: map.get($spacing, 200);
+    color: map.get($colors, grey-500);
+    font: map.get(map.get($text-presets, 5), font);
+    letter-spacing: map.get(map.get($text-presets, 5), letter-spacing);
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-right: 0;
+    padding-left: 0;
+    max-width: 640px;
+  }
+
+  .hero {
+    &__slider {
+      height: 400px;
+
+      &-btn {
+        width: 80px;
+        height: 80px;
+      }
+    }
+
+    &__title {
+      font: map.get(map.get($text-presets, 1), font);
+      letter-spacing: map.get(map.get($text-presets, 1), letter-spacing);
+      text-wrap: stable;
+    }
+
+    &__link {
+      display: inline-flex;
+      justify-content: start;
+      gap: map.get($spacing, 300);
+    }
+  }
+
+  .about {
+    &__container {
+      padding-top: map.get($spacing, 800);
+      padding-bottom: map.get($spacing, 800);
+    }
+
+    &__image {
+      width: 100%;
+
+      &-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &__title {
+      font: map.get(map.get($text-presets, 3), font);
+      letter-spacing: map.get(map.get($text-presets, 3), letter-spacing);
+    }
+  }
+}
+
+@media (min-width: 1440px) {
+  .burger-menu__open {
+    display: none;
+  }
+
+  .header {
+    &__container {
+      justify-content: start;
+      align-items: center;
+      gap: 56px;
+      padding-right: 64px;
+      padding-left: 64px;
+      max-width: 100%;
+    }
+
+    &__logo {
+      position: relative;
+      left: 0;
+      transform: translateX(0px);
+    }
+
+    &__nav {
+      display: block;
+
+      .nav__list {
+        padding-left: 0;
+      }
+
+      .nav__link {
+        color: map.get($colors, white);
+      }
+    }
+  }
+
+  main {
+    display: flex;
+    flex-wrap: wrap;
+    height: 100dvh;
+  }
+
+  .hero {
+    display: flex;
+    width: 100%;
+    height: 70%;
+
+    &__slider {
+      width: 60%;
+      height: 100%;
+    }
+
+    &__content {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 0 100px;
+      width: 40%;
+    }
+  }
+
+  .about {
+    display: flex;
+    width: 100%;
+    height: 30%;
+
+    &__image {
+      height: 100%;
+
+      &-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+    }
+
+    &__container {
+      padding: 48px 59px;
+    }
+  }
+}
